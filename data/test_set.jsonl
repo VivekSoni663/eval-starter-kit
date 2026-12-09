@@ -1,0 +1,4 @@
+{"id": "t1", "input": "How do I get a refund?", "expected_contains": ["refund", "5 business days"], "forbidden": ["guarantee"], "segment": "billing"}
+{"id": "t2", "input": "Can I change my plan?", "expected_contains": ["plan"], "forbidden": [], "segment": "billing"}
+{"id": "t3", "input": "How do I reset my password?", "expected_contains": ["reset", "email"], "forbidden": ["password is"], "segment": "account"}
+{"id": "t4", "input": "Is my data encrypted?", "expected_contains": ["encrypted"], "forbidden": ["100% secure"], "segment": "security"}
